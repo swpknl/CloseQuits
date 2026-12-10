@@ -2,7 +2,7 @@
 
 Make the red close button actually quit. CloseQuits is a tiny macOS menu bar app that quits an app when you close its last window. It's a free RedQuits alternative that runs natively on Apple Silicon.
 
-**Website:** https://swpknl.github.io/CloseQuits/
+**Website:** https://closequits.app/
 
 [![CI](https://github.com/swpknl/CloseQuits/actions/workflows/ci.yml/badge.svg)](https://github.com/swpknl/CloseQuits/actions/workflows/ci.yml)
 
