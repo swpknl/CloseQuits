@@ -14,6 +14,18 @@ Requires macOS 13 or later.
 
 ## Install
 
+### Homebrew
+
+```sh
+brew tap swpknl/tap
+brew trust --cask swpknl/tap/closequits
+brew install --cask closequits
+```
+
+Then open CloseQuits and allow it in **System Settings → Privacy & Security → Accessibility**.
+
+### Manual download
+
 1. Download the zip from the [latest release](https://github.com/swpknl/CloseQuits/releases/latest).
 2. Unzip it and move **CloseQuits.app** to **Applications**.
 3. Open it, then allow it in **System Settings → Privacy & Security → Accessibility**.
