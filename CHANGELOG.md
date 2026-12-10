@@ -1,0 +1,9 @@
+# Changelog
+
+## 1.0.0
+
+- Quit apps when their last window is closed with the red button
+- Fallback for apps that hide their windows from Accessibility, such as WhatsApp
+- Per-app exclusions
+- Start at login
+- Universal binary for Apple Silicon and Intel
