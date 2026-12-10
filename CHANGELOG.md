@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Start at login is now on by default
+
 ## 1.0.0
 
 - Quit apps when their last window is closed with the red button

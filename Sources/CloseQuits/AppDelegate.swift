@@ -18,11 +18,26 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         item.menu = menu
         statusItem = item
 
+        enableLoginItemOnFirstLaunch()
         Accessibility.limitMessagingTimeout()
         if !Accessibility.isTrusted { Accessibility.requestAccess() }
 
         monitor = CloseButtonMonitor { [weak self] button in self?.closeButtonClicked(button) }
         monitor?.start()
+    }
+
+    private func enableLoginItemOnFirstLaunch() {
+        // Only from an Applications folder, so a copy in Downloads or a build folder isn't registered.
+        guard !preferences.didSetUpLoginItem,
+              Bundle.main.bundlePath.contains("/Applications/")
+        else { return }
+        do {
+            try SMAppService.mainApp.register()
+            preferences.didSetUpLoginItem = true
+        } catch {
+            // Try again next launch; the menu item still works in the meantime.
+            NSLog("Couldn't enable start at login: %@", error.localizedDescription)
+        }
     }
 
     private func closeButtonClicked(_ button: Accessibility.CloseButton) {

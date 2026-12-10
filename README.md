@@ -7,7 +7,7 @@ Make the red close button actually quit. CloseQuits is a tiny macOS menu bar app
 - Native on Apple Silicon and Intel
 - Quits politely, so apps can still ask you to save changes
 - Per-app exclusions
-- Optional start at login
+- Starts at login (you can turn this off)
 - No network access, no analytics, no dependencies
 
 Requires macOS 13 or later.
@@ -31,7 +31,7 @@ Click the ⓧ icon in the menu bar:
 | Enabled | Turns CloseQuits on or off |
 | Never Quit *App* | Keeps the app you're using running with no windows |
 | Excluded Apps | Lists exclusions; click one to remove it |
-| Start at Login | Launches CloseQuits when you log in |
+| Start at Login | Launches CloseQuits when you log in. On by default |
 
 Finder is never quit. Only the red button triggers CloseQuits; ⌘W and ⌘M don't.
 

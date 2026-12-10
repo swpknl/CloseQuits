@@ -20,6 +20,12 @@ final class PreferencesTests: XCTestCase {
         XCTAssertTrue(preferences.excluded.isEmpty)
     }
 
+    func testLoginItemSetUpIsRemembered() {
+        XCTAssertFalse(Preferences(defaults: defaults).didSetUpLoginItem)
+        Preferences(defaults: defaults).didSetUpLoginItem = true
+        XCTAssertTrue(Preferences(defaults: defaults).didSetUpLoginItem)
+    }
+
     func testEnabledPersists() {
         Preferences(defaults: defaults).isEnabled = false
         XCTAssertFalse(Preferences(defaults: defaults).isEnabled)

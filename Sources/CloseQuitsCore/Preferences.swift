@@ -5,6 +5,7 @@ public final class Preferences {
     private enum Key {
         static let enabled = "enabled"
         static let excluded = "excluded"
+        static let didSetUpLoginItem = "didSetUpLoginItem"
     }
 
     private let defaults: UserDefaults
@@ -21,6 +22,12 @@ public final class Preferences {
     public var excluded: Set<String> {
         get { Set(defaults.stringArray(forKey: Key.excluded) ?? []) }
         set { defaults.set(newValue.sorted(), forKey: Key.excluded) }
+    }
+
+    /// Whether start at login has been turned on by default, so a user's later choice is left alone.
+    public var didSetUpLoginItem: Bool {
+        get { defaults.bool(forKey: Key.didSetUpLoginItem) }
+        set { defaults.set(newValue, forKey: Key.didSetUpLoginItem) }
     }
 
     public func toggleExclusion(of bundleID: String) {
