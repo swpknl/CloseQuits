@@ -11,9 +11,9 @@ Issues and pull requests are welcome.
 1. Update `VERSION` and `CHANGELOG.md`.
 2. Tag and push: `git tag v1.2.3 && git push origin v1.2.3`.
 
-3. Update `version` and `sha256` in `Casks/closequits.rb` in [homebrew-tap](https://github.com/swpknl/homebrew-tap).
+The release workflow builds and publishes the zip, then updates the cask in [homebrew-tap](https://github.com/swpknl/homebrew-tap). That last step needs a `HOMEBREW_TAP_TOKEN` secret: a fine-grained token with **Contents: Read and write** on the tap repository only.
 
-The release workflow builds and publishes the zip. To sign and notarize it, add these repository secrets (requires a paid Apple Developer account):
+ To sign and notarize it, add these repository secrets (requires a paid Apple Developer account):
 
 | Secret | Value |
 |---|---|
