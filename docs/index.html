@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>RedQuits Alternative for Apple Silicon Macs – CloseQuits (Free)</title>
+<meta name="description" content="Looking for RedQuits on Apple Silicon? CloseQuits is a free, open-source alternative that quits a Mac app when you close its last window with the red button.">
+<link rel="canonical" href="https://swpknl.github.io/CloseQuits/">
+<link rel="icon" href="icon-64.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CloseQuits – a free RedQuits alternative for Apple Silicon">
+<meta property="og:description" content="Make the red close button actually quit Mac apps. Free and open source.">
+<meta property="og:url" content="https://swpknl.github.io/CloseQuits/">
+<meta property="og:image" content="https://swpknl.github.io/CloseQuits/icon-512.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "CloseQuits",
+  "description": "A free, open-source RedQuits alternative that quits a Mac app when you close its last window.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "macOS 13 or later",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "url": "https://swpknl.github.io/CloseQuits/",
+  "downloadUrl": "https://github.com/swpknl/CloseQuits/releases/latest",
+  "image": "https://swpknl.github.io/CloseQuits/icon-512.png",
+  "license": "https://opensource.org/license/mit"
+}
+</script>
+<style>
+  :root { color-scheme: light dark; --bg: #fff; --text: #1d1d1f; --muted: #5f5f66; --card: #f5f5f7; --accent: #c4261d; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161618; --text: #f2f2f4; --muted: #a8a8b0; --card: #232326; --accent: #ff6b62; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 1.0625rem/1.6 system-ui, sans-serif; }
+  main, footer { max-width: 42rem; margin-inline: auto; padding: 1.5rem; }
+  header { text-align: center; padding-block: 2rem 1rem; }
+  h1 { font-size: clamp(1.8rem, 6vw, 2.6rem); line-height: 1.2; text-wrap: balance; }
+  h2 { margin-top: 2.5rem; }
+  a { color: var(--accent); }
+  .button { display: inline-block; background: #c4261d; color: #fff; padding: .7rem 1.4rem; border-radius: .6rem; font-weight: 600; text-decoration: none; }
+  pre { background: var(--card); padding: 1rem; border-radius: .6rem; overflow-x: auto; }
+  footer { color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon-512.png" alt="CloseQuits app icon" width="128" height="128">
+    <h1>CloseQuits: a RedQuits alternative for Apple Silicon</h1>
+    <p>A free, open-source Mac menu bar app that makes the red close button actually quit. Close an app's last window and the app quits too.</p>
+    <p><a class="button" href="https://github.com/swpknl/CloseQuits/releases/latest">Download for Mac</a></p>
+    <p><a href="https://github.com/swpknl/CloseQuits">View the source on GitHub</a></p>
+  </header>
+
+  <h2>Features</h2>
+  <ul>
+    <li>Runs natively on Apple Silicon, and on Intel Macs</li>
+    <li>Quits normally, so apps can still ask you to save your work</li>
+    <li>Lets you choose apps that should never quit</li>
+    <li>Starts at login, which you can turn off</li>
+    <li>No analytics and no network access</li>
+  </ul>
+
+  <h2>Install with Homebrew</h2>
+  <pre><code>brew tap swpknl/tap
+brew trust --cask swpknl/tap/closequits
+brew install --cask closequits</code></pre>
+
+  <h2>Or download it</h2>
+  <ol>
+    <li>Download the zip from the <a href="https://github.com/swpknl/CloseQuits/releases/latest">latest release</a>.</li>
+    <li>Move CloseQuits to your Applications folder and open it.</li>
+    <li>Allow it in System Settings → Privacy &amp; Security → Accessibility.</li>
+  </ol>
+  <p>CloseQuits isn't notarized by Apple yet. If macOS blocks it, go to System Settings → Privacy &amp; Security and click <strong>Open Anyway</strong>.</p>
+
+  <h2>Questions</h2>
+
+  <h3>Is there a RedQuits alternative that works on M-series Macs?</h3>
+  <p>Yes. CloseQuits is built natively for Apple Silicon and requires macOS 13 or later.</p>
+
+  <h3>How do I make the red X quit an app on a Mac?</h3>
+  <p>macOS usually keeps an app running after you close its windows. With CloseQuits running, clicking the red button on the last window also quits the app.</p>
+
+  <h3>Does ⌘W quit the app too?</h3>
+  <p>No. Only the red button does. Minimizing a window doesn't quit anything either.</p>
+
+  <h3>Why does it need Accessibility access?</h3>
+  <p>To tell when you click a close button and whether the app has other windows open. It doesn't read your keystrokes.</p>
+
+  <h3>Is CloseQuits the same as RedQuits?</h3>
+  <p>No. CloseQuits is a separate project, written from scratch, with a similar purpose.</p>
+</main>
+<footer>
+  <p>CloseQuits is MIT licensed. It is not affiliated with or endorsed by RedQuits or its developer.</p>
+</footer>
+</body>
+</html>
