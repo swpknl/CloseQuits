@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- No app changes. Releases now update the Homebrew cask automatically.
+
 ## 1.0.1
 
 - Start at login is now on by default
